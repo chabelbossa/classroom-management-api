@@ -1,9 +1,9 @@
 import type {Request, Response, NextFunction} from "express";
 import {ArcjetNodeRequest, slidingWindow} from "@arcjet/node";
-import aj from '../config/arcjet.js';
+import aj, { isArcjetConfigured } from '../config/arcjet.js';
 
 const securityMiddleware = async (req: Request, res: Response, next: NextFunction) => {
-    if(process.env.NODE_ENV === 'test') return next();
+    if(process.env.NODE_ENV === 'test' || !isArcjetConfigured) return next();
 
     try {
         const role: RateLimitRole = req.user?.role ?? 'guest';

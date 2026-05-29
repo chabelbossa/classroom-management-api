@@ -1,11 +1,9 @@
 import arcjet, { shield, detectBot, slidingWindow } from "@arcjet/node";
 
-if (!process.env.ARCJET_KEY && process.env.NODE_ENV !== 'test') {
-    throw new Error('ARCJET_KEY env is required');
-}
+export const isArcjetConfigured = Boolean(process.env.ARCJET_KEY);
 
 const aj = arcjet({
-    key: process.env.ARCJET_KEY!,
+    key: process.env.ARCJET_KEY || "local-development-placeholder",
     rules: [
         shield({ mode: "LIVE" }),
         detectBot({

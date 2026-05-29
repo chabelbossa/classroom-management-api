@@ -21,7 +21,7 @@
 
   </div>
 
-  <h3 align="center">(Backend) University Dashboard Management</h3>
+  <h3 align="center">Classroom Management API | University API</h3>
 
    <div align="center">
      Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/watch?v=XUkNR-JfHwo" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
@@ -47,7 +47,26 @@ If you prefer visual learning, this is the perfect resource for you. Follow our 
 
 ## <a name="introduction">✨ Introduction</a>
 
-A high-performance PERN stack (PostgreSQL, Express, React, Node.js) academic hub. This multi-role system (Admin, Teacher, Student) utilizes a decoupled architecture where an Express/Node.js backend serves a modular React frontend powered by Refine. By leveraging PostgreSQL (Neon) with Drizzle ORM, it ensures type-safe data integrity for class management, automated scheduling, and real-time analytics. Secure access is managed via Better-Auth, providing a robust, controlled-access environment for campus operations.
+Classroom Management API is an Express, Better Auth, Drizzle, and PostgreSQL API prepared for portfolio presentation. It keeps the original academic management routes while allowing local development without Arcjet credentials by skipping the security middleware when `ARCJET_KEY` is not configured.
+
+## Portfolio Snapshot
+
+![Classroom Management API paired dashboard](docs/screenshots/classroom-management-api-dashboard.png)
+
+Classroom Management API powers the paired academic dashboard with authentication, role-aware data access, class management, faculty records, and local PostgreSQL persistence.
+
+**Resume highlights**
+
+- Customized a Node.js, Express, Drizzle, Better Auth, Arcjet, and PostgreSQL backend for local portfolio reproduction.
+- Added local defaults so the API can run against `classroom_management_dev` without hosted database credentials.
+- Verified the backend with dependency installation, a successful TypeScript build, and an API smoke check during the local verification pass.
+
+**Local verification**
+
+- `npm install`
+- `npm run build`
+- Local PostgreSQL database: `classroom_management_dev`
+- Paired UI screenshot: `docs/screenshots/classroom-management-api-dashboard.png`
 
 If you're getting started and need assistance or face any bugs, join our active Discord community with over **50k+** members. It's a place where people help each other out.
 

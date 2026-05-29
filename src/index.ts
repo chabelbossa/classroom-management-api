@@ -12,7 +12,7 @@ import {toNodeHandler} from "better-auth/node";
 import {auth} from "./lib/auth.js";
 
 const app = express();
-const PORT = 8000;
+const PORT = Number(process.env.PORT ?? 8000);
 
 if (!process.env.FRONTEND_URL) throw new Error('FRONTEND_URL is not set in .env file');
 
@@ -33,7 +33,7 @@ app.use('/api/classes', classesRouter)
 app.use(securityMiddleware);
 
 app.get('/', (req, res) => {
-  res.send('Hello, welcome to the Classroom API!');
+  res.send('Hello, welcome to the Classroom Management Platform API!');
 });
 
 app.listen(PORT, () => {
